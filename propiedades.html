@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Propiedades | Portal Inmobiliario</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f6f5;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:linear-gradient(90deg,#1B5E20,#2E7D32);
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+.navbar-brand img{
+height:50px;
+border-radius:6px;
+}
+
+.nav-link{
+color:white !important;
+font-weight:500;
+}
+
+.nav-link:hover{
+color:#FFD600 !important;
+}
+
+/* TITULO */
+
+.titulo{
+text-align:center;
+margin:40px 0;
+font-weight:bold;
+color:#1B5E20;
+text-transform:uppercase;
+}
+
+/* TARJETAS */
+
+.card{
+border:none;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+height:220px;
+object-fit:cover;
+}
+
+.precio{
+color:#FF6F00;
+font-weight:bold;
+font-size:20px;
+}
+
+/* BOTON */
+
+.btn-propiedad{
+background:#FF6F00;
+color:white;
+border:none;
+font-weight:bold;
+}
+
+.btn-propiedad:hover{
+background:#FFD600;
+color:black;
+}
+
+/* PAGINACION */
+
+.pagination .page-link{
+color:#1B5E20;
+font-weight:bold;
+cursor:pointer;
+}
+
+.pagination .page-link:hover{
+background:#FFD600;
+color:black;
+}
+
+/* FOOTER */
+
+footer{
+background:linear-gradient(90deg,#1B5E20,#2E7D32);
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+font-size:28px;
+padding:15px;
+border-radius:50%;
+z-index:999;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+
+<div class="container">
+
+<a class="navbar-brand" href="index.html">
+<img src="logoo.png">
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Inicio</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Blog.html">Blog</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="propiedades.html">Propiedades</a>
+</li>
+
+<!-- SERVICIOS -->
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+Servicios
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+<a class="dropdown-item" href="#">Comprar propiedad</a>
+</li>
+
+<li>
+<a class="dropdown-item" href="#">Vender propiedad</a>
+</li>
+
+<li>
+<a class="dropdown-item" href="#">Arrendar propiedad</a>
+</li>
+
+<li>
+<a class="dropdown-item" href="#">Avalúos inmobiliarios</a>
+</li>
+
+<li>
+<a class="dropdown-item" href="#">Hipotecas</a>
+</li>
+
+</ul>
+
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contacto.html">Contacto</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- TITULO -->
+
+<h2 class="titulo">Propiedades Disponibles</h2>
+
+<!-- PROPIEDADES -->
+
+<div class="container">
+
+<div class="row g-4" id="propiedades-container">
+
+<!-- CASA 1 -->
+
+<div class="col-md-4 propiedad">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+
+<div class="card-body">
+
+<h5 class="card-title">Casa Campestre</h5>
+
+<p class="precio">$450.000.000</p>
+
+<p>3 habitaciones • 2 baños • Garaje</p>
+
+<a href="https://wa.me/573157511687" class="btn btn-propiedad w-100">
+Consultar por WhatsApp
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CASA 2 -->
+
+<div class="col-md-4 propiedad">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+
+<div class="card-body">
+
+<h5 class="card-title">Apartamento Moderno</h5>
+
+<p class="precio">$320.000.000</p>
+
+<p>2 habitaciones • 2 baños • Balcón</p>
+
+<a href="https://wa.me/573157511687" class="btn btn-propiedad w-100">
+Consultar por WhatsApp
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CASA 3 -->
+
+<div class="col-md-4 propiedad">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+
+<div class="card-body">
+
+<h5 class="card-title">Casa Familiar</h5>
+
+<p class="precio">$510.000.000</p>
+
+<p>4 habitaciones • 3 baños • Patio</p>
+
+<a href="https://wa.me/573157511687" class="btn btn-propiedad w-100">
+Consultar por WhatsApp
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PAGINACION -->
+
+<div class="container mt-5">
+
+<nav>
+
+<ul class="pagination justify-content-center" id="paginacion">
+
+<li class="page-item"><a class="page-link" onclick="cambiarPagina(1)">1</a></li>
+<li class="page-item"><a class="page-link" onclick="cambiarPagina(2)">2</a></li>
+<li class="page-item"><a class="page-link" onclick="cambiarPagina(3)">3</a></li>
+<li class="page-item"><a class="page-link" onclick="cambiarPagina(4)">4</a></li>
+<li class="page-item"><a class="page-link" onclick="cambiarPagina(5)">5</a></li>
+<li class="page-item"><a class="page-link" onclick="cambiarPagina(6)">6</a></li>
+<li class="page-item"><a class="page-link" onclick="cambiarPagina(7)">7</a></li>
+<li class="page-item"><a class="page-link" onclick="cambiarPagina(8)">8</a></li>
+<li class="page-item"><a class="page-link" onclick="cambiarPagina(9)">9</a></li>
+<li class="page-item"><a class="page-link" onclick="cambiarPagina(10)">10</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+<p>© 2026 Portal Inmobiliario</p>
+</footer>
+
+<!-- WHATSAPP -->
+
+<a href="https://wa.me/573157511687" class="whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+function cambiarPagina(pagina){
+
+alert("Mostrando propiedades de la página " + pagina);
+
+}
+
+</script>
+
+</body>
+
+</html>
